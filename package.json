@@ -1,0 +1,51 @@
+{
+  "name": "fathombridge",
+  "version": "1.0.0",
+  "description": "Zero-install MCP server for Fathom meeting intelligence. Connect any AI CLI or IDE to your Fathom transcripts, summaries, and action items.",
+  "keywords": [
+    "mcp",
+    "fathom",
+    "meetings",
+    "transcripts",
+    "ai",
+    "claude",
+    "cursor",
+    "model-context-protocol",
+    "meeting-intelligence",
+    "action-items"
+  ],
+  "author": "Nauman Pathan",
+  "license": "MIT",
+  "homepage": "https://github.com/naumanpathan/fathombridge#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/naumanpathan/fathombridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/naumanpathan/fathombridge/issues"
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "fathombridge": "dist/index.js"
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build",
+    "test": "node dist/index.js --test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.10.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
